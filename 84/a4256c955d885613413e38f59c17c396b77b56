@@ -1,0 +1,19 @@
+Dockerfile
+  s_84d2bec1c13982::t_cd4d4ffafdf7f0 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "84a4256c955d885613413e38f59c17c396b77b56",
+  "prompts": {},
+  "sessions": {
+    "s_84d2bec1c13982": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8182268d-ebc7-4cc8-9eee-6e670de8b9cf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ryan Brereton <ryan@luminsports.com>"
+    }
+  }
+}
